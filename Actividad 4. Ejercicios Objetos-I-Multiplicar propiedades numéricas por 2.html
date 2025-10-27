@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Multiplicar propiedades numéricas por 2</title>
+    </head>
+    <body>
+        <script>
+        /*Crea una función multiplyNumeric(obj) que multiplique todas las propiedades numéricas
+        de obj por 2. En la función usa un bucle for in para recorrer el objeto*/
+        let menu = {
+            width: 200,
+            height: 300,
+            title: "Mi menú"
+        };
+        for (let c in menu){
+            console.log(menu[c]);
+        }
+        function multiplyNumeric(objeto){
+            for (let clave in objeto){
+                if (typeof objeto[clave] == typeof 5){
+                    objeto[clave] *= 2;
+                }
+            }
+        }
+        multiplyNumeric(menu);
+        console.log("Uso de multiplyNumeric:")
+        for (let c in menu){
+            console.log(menu[c]);
+        }
+        </script>
+    </body>
+</html>

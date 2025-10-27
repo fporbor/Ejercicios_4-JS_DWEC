@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Suma de propiedades de un objeto</title>
+    </head>
+    <body>
+        <script>
+            /* Escribe el código para sumar todos los salarios y almacenar el resultado en la
+            variable sum. */
+        let salaries = {
+            John: 100,
+            Ann: 160,
+            Pete: 130
+        }
+        function suma(objeto){
+            let sum = 0;
+            for (let clave in objeto){
+                sum += objeto[clave];
+            }
+            return sum;
+        }
+        console.log(suma(salaries));
+        </script>
+    </body>
+</html>
